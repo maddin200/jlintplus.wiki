@@ -10,7 +10,7 @@ https://sourceforge.net/projects/jlint/
 File structure:
 * root
 * root/jlintwin32
-* root/jlintwin32/
+* root/jlintwin32/antic
 * root/jlintwin32/jlint
 * root/jlintwin32/zlib
 
