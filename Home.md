@@ -7,6 +7,13 @@ See Copying File for license.
 Original project page:
 https://sourceforge.net/projects/jlint/
 
+File structure:
+root
+root/jlintwin32
+root/jlintwin32/
+root/jlintwin32/jlint
+root/jlintwin32/zlib
+
 Realized as Code:Blocks project; configurations:
 - MinGW
 - Clang Windows
