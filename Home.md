@@ -1,3 +1,3 @@
 Welcome to the jlintplus wiki!
 
-Fork of jlint iStatic Code analyzere in C++
+Fork of jlint Static Code Analyzer in C++
