@@ -6,3 +6,8 @@ See Copying File for license.
 
 Original project page:
 https://sourceforge.net/projects/jlint/
+
+Realized as Code:Blocks project; configurations:
+- MinGW
+- Clang Windows
+- VS 2010 (planned) 
