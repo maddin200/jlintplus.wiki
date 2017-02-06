@@ -11,3 +11,5 @@ Realized as Code:Blocks project; configurations:
 - MinGW
 - Clang Windows
 - VS 2010 (planned) 
+- gcc Linux (planned)
+- clang Linux (planned)
