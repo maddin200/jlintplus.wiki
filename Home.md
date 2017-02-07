@@ -2,7 +2,7 @@ Welcome to the jlintplus wiki!
 
 Fork of jlint (JavaLint) Static Code Analyzer for Java (programmed in C++).
 
-Originially invented by Konstantin Knizhnik and Cyrille Artho.
+Originally invented by Konstantin Knizhnik and Cyrille Artho.
 
 See Copying File for license.
 
