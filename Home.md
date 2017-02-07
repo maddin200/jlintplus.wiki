@@ -1,6 +1,6 @@
 Welcome to the jlintplus wiki!
 
-Fork of jlint Static Code Analyzer for Java (programmed in C++).
+Fork of jlint (JavaLint) Static Code Analyzer for Java (programmed in C++).
 
 See Copying File for license.
 
