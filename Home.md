@@ -23,3 +23,6 @@ Configurations:
 - VS 2008 
 - gcc Linux (planned)
 - clang Linux (planned)
+
+Usage:
+jlint classfile
