@@ -9,6 +9,9 @@ See Copying File for license.
 Original project page:
 https://sourceforge.net/projects/jlint/
 
+Documentation:
+http://www.informatik.uni-kiel.de/~java/doc/jlint/manual.html
+
 File structure:
 * root
 * root/jlintwin32
