@@ -14,7 +14,8 @@ File structure:
 * root/jlintwin32/jlint
 * root/jlintwin32/zlib
 
-Realized as Code:Blocks project; configurations:
+Realized as Code:Blocks project, Visual Studio 2008 solution and Xcode project (planned).
+Configurations:
 - MinGW
 - Clang Windows
 - VS 2008 
