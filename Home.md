@@ -23,9 +23,9 @@ jlintplus uses zlib (http://www.zlib.net/).
 
 Realized as Code:Blocks project, Visual Studio 2008 solution and Xcode project (planned).
 Configurations:
-- MinGW
-- Clang Windows
-- VS 2008 
+- MinGW 32bit
+- Clang Windows 32bit
+- VS 2008 32bit
 - gcc Linux (planned)
 - clang Linux (planned)
 
