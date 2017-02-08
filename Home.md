@@ -4,7 +4,7 @@ Fork of the jlint (JavaLint) Static Code Analyzer for Java Bytecode (programmed 
 
 Originally invented by Konstantin Knizhnik and Cyrille Artho.
 
-See Copying File for licensing terms (GPL).
+See COPYING File for licensing terms (GPL).
 
 Original project page:
 https://sourceforge.net/projects/jlint/
