@@ -19,7 +19,7 @@ File structure:
 * root/jlintwin32/jlint
 * root/jlintwin32/zlib
 
-jlintplus uses zlib.
+jlintplus uses zlib (http://www.zlib.net/).
 
 Realized as Code:Blocks project, Visual Studio 2008 solution and Xcode project (planned).
 Configurations:
