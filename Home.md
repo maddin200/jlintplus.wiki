@@ -1,6 +1,6 @@
 Welcome to the jlintplus wiki!
 
-Fork of jlint (JavaLint) Static Code Analyzer for Java Bytecode (programmed in C++).
+Fork of the jlint (JavaLint) Static Code Analyzer for Java Bytecode (programmed in C++).
 
 Originally invented by Konstantin Knizhnik and Cyrille Artho.
 
