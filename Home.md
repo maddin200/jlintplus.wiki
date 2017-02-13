@@ -31,3 +31,6 @@ Configurations:
 
 Usage:
 jlint classfile
+
+Windows installer:
+* root/jlintwin32/installer/setupjlint.exe
