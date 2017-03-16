@@ -34,3 +34,6 @@ jlint classfile
 
 Windows installer:
 * root/jlintwin32/installer/setupjlint.exe
+
+Limits:
+* LLVM version only works on windows with LLVM 3.7.1
