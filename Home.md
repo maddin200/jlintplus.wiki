@@ -32,7 +32,7 @@ Configurations:
 Usage:
 jlint classfile
 
-Windows installer:
+Windows installer (made with InnoSetup):
 * root/jlintwin32/installer/setupjlint.exe
 
 Limits:
